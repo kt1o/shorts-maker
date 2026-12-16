@@ -1,0 +1,8 @@
+yt-dlp[default]>=2025.11.12
+faster-whisper>=1.1.0
+opencv-python>=4.8
+numpy>=1.24
+requests>=2.31
+edge-tts>=7.0
+Pillow>=10
+piper-tts>=1.2

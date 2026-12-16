@@ -1,0 +1,12 @@
+.venv/
+.env
+work/
+output/
+__pycache__/
+*.pyc
+.webview/
+.appwindow/
+.nowebview
+settings.json
+app.log
+app_error.txt
